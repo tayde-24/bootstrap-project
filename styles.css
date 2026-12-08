@@ -102,3 +102,17 @@ h1, h2, h3, h4, h5, h6 {
     border: 2px solid #B8692E;
     color: #B8692E;
 }
+
+.more-info {
+    display: none;
+}
+
+.learn-more {
+    color: #B8692E;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.learn-more:hover {
+    text-decoration: underline;
+}
