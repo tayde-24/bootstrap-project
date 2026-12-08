@@ -1,0 +1,98 @@
+/* 
+Color palettes:
+Brand color (logo, buttons)	
+#B5654A
+
+Heading text	
+#3B2A22
+
+Body text	
+#6E625C
+
+Small label (“Fresh every morning”)	
+#7F8A6C, uppercase, letter-spaced
+
+Page background	
+#FFF8F1
+
+Card icon squares	
+#F4E6DA
+
+---------------------------------------------------------
+Fonts	A serif for the logo and big heading, a clean sans-serif for everything else (any free Google Fonts)
+Rounded corners	Buttons fully round, cards about 18px, image about 24px
+
+*/
+
+main {
+    background-color: #FFF8F1;
+}
+
+.navbar-brand {
+    color: #3B2A22;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #3B2A22;
+}
+.custom-rounded {
+    border-radius: 20px;
+}
+
+/* .custom-thumbnail {
+    width: 15%;
+    height: auto;
+    filter: invert(100%) brightness(0);
+} */
+
+.navbar {
+    --bs-navbar-active-color: #B8692E;
+    --bs-navbar-hover-color: #B8692E;
+}
+
+.navbar .nav-link.active {
+    font-weight: 600;
+}
+
+
+.icon-shape {
+    display: block;
+    width: 48px;
+    height: 48px;
+    background-color: #B8692E; 
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+}
+
+.icon-bread   { -webkit-mask-image: url("images/bread.png");   mask-image: url("images/bread.png"); }
+.icon-cake    { -webkit-mask-image: url("images/cake.png");    mask-image: url("images/cake.png"); }
+.icon-service { -webkit-mask-image: url("images/service.png"); mask-image: url("images/service.png"); }
+
+.boxes {
+    /* background-color:rgb(89, 168, 168); */
+    border: 2px solid #b86a2e3c;
+    background-color: white;
+}
+
+.back-color {
+    background-color: #F4E6DA;
+}
+
+.icon {
+    display: inline-flex;
+}
+
+.btn-order {
+    background-color: #B8692E;
+    color: white;    
+}
+
+.btn-menu {
+    border: 2px solid #B8692E;
+    color: #B8692E;
+}
